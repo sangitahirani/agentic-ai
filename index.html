@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConnectGenius - AI CRM</title>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa; /* Light Gray Background */
+            color: #333;
+        }
+
+        header {
+            background-color: #28a745; /* Primary Color */
+            color: white;
+            padding: 2rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+            font-weight: bold;
+        }
+
+        header p {
+            margin: 0;
+            font-size: 1.2rem;
+        }
+
+        .hero {
+            background-color: #ffffff; /* White Background */
+            padding: 4rem 3rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+
+        .hero img {
+            width: 50%;
+            max-width: 400px;
+        }
+
+        .hero .content {
+            width: 50%;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            line-height: 2em;
+        }
+
+        .hero button {
+            background-color: #007bff; /* Secondary Color */
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .features {
+            padding: 3rem 2rem;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .feature {
+            width: 30%;
+            margin-bottom: 2rem;
+        }
+
+        .feature img {
+            width: 60px;
+            margin-bottom: 1rem;
+        }
+
+        .feature h3 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature p {
+            font-size: 1.2rem;
+            line-height: 1.6em;
+        }
+
+        .how-it-works {
+            padding: 3rem 2rem;
+            background-color: #f8f9fa; /* Light Gray Background */
+        }
+
+        .how-it-works h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .how-it-works ol {
+            list-style: none;
+            padding: 0;
+        }
+
+        .how-it-works ol li {
+            margin-bottom: 1rem;
+        }
+
+        .how-it-works ol li img {
+            width: 50px;
+            margin-right: 1rem;
+        }
+
+        .testimonials {
+            background-color: #ffffff; /* White Background */
+            padding: 3rem 2rem;
+        }
+
+        .testimonial {
+            margin-bottom: 2rem;
+        }
+
+        .testimonial img {
+            width: 50px;
+            border-radius: 50%;
+            margin-right: 1rem;
+        }
+
+        .pricing {
+            padding: 3rem 2rem;
+            background-color: #ffffff; /* White Background */
+        }
+
+        .pricing h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .pricing .plan {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 2rem;
+        }
+
+        .pricing .plan .price {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #28a745; /* Primary Color */
+            color: white;
+            padding: 2rem 1.5rem;
+            text-align: center;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+        }
+
+        footer img {
+            width: 24px;
+            height: 24px;
+            margin-right: 0.5rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1.1rem;
+            }
+
+            .hero img {
+                width: 80%;
+            }
+
+            .hero .content {
+                width: 100%;
+            }
+
+            .features {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .feature {
+                width: 80%;
+                margin-bottom: 1rem;
+            }
+
+            footer a {
+                display: inline-block;
+                margin: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ConnectGenius</h1>
+        <p>AI-Powered CRM for Smarter Growth</p>
+    </header>
+
+    <section class="hero">
+        <img src="https://via.placeholder.com/800x400" alt="CRM Illustration">
+        <div class="content">
+            <h2>Stop Chasing Leads, Start Closing Deals</h2>
+            <p>ConnectGenius uses AI to analyze customer interactions, predict needs, and automate personalized follow-ups – so you can focus on what matters most: growing your business.</p>
+            <button>Get Started Free</button>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature">
+            <img src="https://via.placeholder.com/60x60" alt="Lead Scoring">
+            <h3>Automated Lead Scoring</h3>
+            <p>Our AI automatically scores leads based on engagement and likelihood to convert, ensuring you prioritize your best opportunities.</p>
+        </div>
+
+        <div class="feature">
+            <img src="https://via.placeholder.com/60x60" alt="Personalized Outreach">
+            <h3>Intelligent Outreach</h3>
+            <p>ConnectGenius crafts personalized follow-up messages tailored to each customer's unique needs and behavior.</p>
+        </div>
+
+        <div class="feature">
+            <img src="https://via.placeholder.com/60x60" alt="Predictive Analytics">
+            <h3>Predictive Insights</h3>
+            <p>Gain a deeper understanding of your customer base with predictive analytics – identify trends and anticipate future needs.</p>
+        </div>
+
+        <div class="feature">
+            <img src="https://via.placeholder.com/60x60" alt="Seamless Integration">
+            <h3>Easy Integration</h3>
+            <p>ConnectGenius integrates seamlessly with your existing CRM and marketing tools for a smooth workflow.</p>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <h3>How it Works</h3>
+        <ol>
+            <li><img src="https://via.placeholder.com/50x50" alt="Step 1"><p>Connect your data sources.</p></li>
+            <li><img src="https://via.placeholder.com/50x50" alt="Step 2"><p>Let our AI analyze your customer interactions.</p></li>
+            <li><img src="https://via.placeholder.com/50x50" alt="Step 3"><p>Receive personalized insights and automated follow-ups.</p></li>
+        </ol>
+    </section>
+
+    <section class="testimonials">
+        <h3>What Our Customers Say</h3>
+        <div>
+            <img src="https://via.placeholder.com/50x50" alt="Customer 1">
+            <p>"ConnectGenius has completely transformed our sales process. We're closing more deals and building stronger relationships with our customers." - John Doe, CEO</p>
+        </div>
+
+        <div>
+            <img src="https://via.placeholder.com/50x50" alt="Customer 2">
+            <p>"The AI-powered personalization is incredible! It's like having a dedicated sales assistant for every customer." - Jane Smith, Marketing Manager</p>
+        </div>
+    </section>
+
+    <section class="pricing">
+        <h3>Choose Your Plan</h3>
+        <div class="plan">
+            <div class="price">$29/month</div>
+            <h3>Basic</h3>
+            <ul>
+                <li>Lead Scoring</li>
+                <li>Email Automation</li>
+                <li>Limited Integrations</li>
+            </ul>
+        </div>
+
+        <div class="plan">
+            <div class="price">$79/month</div>
+            <h3>Pro</h3>
+            <ul>
+                <li>All Basic Features</li>
+                <li>Predictive Analytics</li>
+                <li>Unlimited Integrations</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 ConnectGenius. All rights reserved.</p>
+        <a href="#">Terms of Service</a> | <a href="#">Privacy Policy</a>
+        <img src="https://via.placeholder.com/24x24" alt="Facebook">
+        <img src="https://via.placeholder.com/24x24" alt="Twitter">
+        <img src="https://via.placeholder.com/24x24" alt="LinkedIn">
+    </footer>
+
+</body>
+</html>

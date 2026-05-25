@@ -1,0 +1,4 @@
+pdfplumber
+rank_bm25
+openai
+requests
